@@ -1,0 +1,226 @@
+{
+  "total_complaints": 1124428,
+  "total_companies": 3263,
+  "all_companies": 5403,
+  "years": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "year_counts": {
+    "2013": 11068,
+    "2014": 39032,
+    "2015": 39565,
+    "2016": 40335,
+    "2017": 47836,
+    "2018": 51078,
+    "2019": 46333,
+    "2020": 53868,
+    "2021": 70302,
+    "2022": 59439,
+    "2023": 68108,
+    "2024": 155896,
+    "2025": 283208,
+    "2026": 158360
+  },
+  "sub_products": [
+    {
+      "name": "I do not know",
+      "count": 445997
+    },
+    {
+      "name": "Other debt",
+      "count": 191781
+    },
+    {
+      "name": "Credit card debt",
+      "count": 172339
+    },
+    {
+      "name": "Medical debt",
+      "count": 75839
+    },
+    {
+      "name": "Other (i.e. phone, health club, etc.)",
+      "count": 44436
+    },
+    {
+      "name": "Auto debt",
+      "count": 31342
+    },
+    {
+      "name": "Credit card",
+      "count": 28626
+    },
+    {
+      "name": "Telecommunications debt",
+      "count": 28386
+    },
+    {
+      "name": "Rental debt",
+      "count": 27012
+    },
+    {
+      "name": "Medical",
+      "count": 21144
+    },
+    {
+      "name": "Payday loan debt",
+      "count": 15936
+    },
+    {
+      "name": "Mortgage debt",
+      "count": 8406
+    },
+    {
+      "name": "Payday loan",
+      "count": 7493
+    },
+    {
+      "name": "Private student loan debt",
+      "count": 5929
+    },
+    {
+      "name": "Federal student loan debt",
+      "count": 5855
+    },
+    {
+      "name": "Mortgage",
+      "count": 4807
+    },
+    {
+      "name": "Auto",
+      "count": 3749
+    },
+    {
+      "name": "Non-federal student loan",
+      "count": 2878
+    },
+    {
+      "name": "Federal student loan",
+      "count": 2473
+    }
+  ],
+  "issues": [
+    {
+      "name": "Attempts to collect debt not owed",
+      "count": 450100
+    },
+    {
+      "name": "Written notification about debt",
+      "count": 219317
+    },
+    {
+      "name": "Took or threatened to take negative or legal action",
+      "count": 132608
+    },
+    {
+      "name": "False statements or representation",
+      "count": 114564
+    },
+    {
+      "name": "Communication tactics",
+      "count": 75875
+    },
+    {
+      "name": "Cont'd attempts collect debt not owed",
+      "count": 60521
+    },
+    {
+      "name": "Disclosure verification of debt",
+      "count": 30729
+    },
+    {
+      "name": "Threatened to contact someone or share information improperly",
+      "count": 12903
+    },
+    {
+      "name": "Improper contact or sharing of info",
+      "count": 10036
+    },
+    {
+      "name": "Electronic communications",
+      "count": 8982
+    },
+    {
+      "name": "Taking/threatening an illegal action",
+      "count": 8793
+    }
+  ],
+  "top_states": [
+    {
+      "state": "TX",
+      "count": 169401
+    },
+    {
+      "state": "FL",
+      "count": 122899
+    },
+    {
+      "state": "CA",
+      "count": 110643
+    },
+    {
+      "state": "GA",
+      "count": 84522
+    },
+    {
+      "state": "NY",
+      "count": 53240
+    },
+    {
+      "state": "IL",
+      "count": 41291
+    },
+    {
+      "state": "PA",
+      "count": 39644
+    },
+    {
+      "state": "NC",
+      "count": 37678
+    },
+    {
+      "state": "NJ",
+      "count": 30464
+    },
+    {
+      "state": "OH",
+      "count": 29861
+    },
+    {
+      "state": "VA",
+      "count": 27694
+    },
+    {
+      "state": "SC",
+      "count": 27691
+    },
+    {
+      "state": "MI",
+      "count": 26167
+    },
+    {
+      "state": "MD",
+      "count": 25015
+    },
+    {
+      "state": "AZ",
+      "count": 24975
+    }
+  ],
+  "data_freshness": "June 2026",
+  "source": "CFPB Consumer Complaint Database",
+  "source_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/"
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debt Collection Complaint Check — Look Up a Debt Collector</title>
+    <meta name="description" content="Search 1.1 million CFPB complaints against debt collectors. Look up any debt collection agency's complaint history, common issues, and response patterns.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Debt Collection Complaint Check</h1>
+        <p class="subtitle">Look up a debt collector's complaint record</p>
+    </header>
+
+    <main>
+        <div class="search-container">
+            <div class="search-tabs">
+                <button class="tab active" data-tab="company">Company Name</button>
+                <button class="tab" data-tab="zip">ZIP Code</button>
+                <button class="tab" data-tab="state">Browse by State</button>
+            </div>
+            <div id="company-search" class="search-panel active">
+                <input type="text" id="search-input" placeholder="Search debt collector name (e.g., Midland Credit, Portfolio Recovery)..." autocomplete="off" autofocus>
+            </div>
+            <div id="zip-search" class="search-panel">
+                <input type="text" id="zip-input" placeholder="Enter ZIP code (e.g., 90210)..." autocomplete="off" maxlength="5" inputmode="numeric">
+            </div>
+            <div id="state-search" class="search-panel">
+                <select id="state-select">
+                    <option value="">Select a state...</option>
+                </select>
+            </div>
+            <div id="search-status" class="search-status"></div>
+        </div>
+
+        <div id="results" class="results"></div>
+
+        <div id="detail" class="detail hidden">
+            <button id="back-btn" class="back-btn">&larr; Back to results</button>
+            <div id="detail-content"></div>
+        </div>
+
+        <div id="intro" class="intro">
+            <div class="intro-stats">
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-complaints">—</div>
+                    <div class="stat-label">Debt Collection Complaints</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-companies">—</div>
+                    <div class="stat-label">Debt Collectors</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-top-issue">—</div>
+                    <div class="stat-label">Report "Debt Not Owed"</div>
+                </div>
+            </div>
+            <div class="trend-chart" id="trend-chart"></div>
+            <div class="intro-text">
+                <h2>What is this?</h2>
+                <p>Every consumer complaint filed with the Consumer Financial Protection Bureau (CFPB)
+                   against debt collectors — 1.1 million complaints, searchable by company name, ZIP code, or state.</p>
+                <p>If a debt collector is contacting you, this tool shows whether other people have complained about
+                   them, what they complained about, and how the company responded.</p>
+
+                <h2>What can I find?</h2>
+                <ul>
+                    <li><strong>Complaint volume</strong> — how many complaints a collector has, and the trend over time</li>
+                    <li><strong>Common issues</strong> — "attempting to collect debt not owed," harassment, false threats, etc.</li>
+                    <li><strong>Debt types</strong> — medical, credit card, auto, student loan, and more</li>
+                    <li><strong>Response patterns</strong> — whether the company responds, and how</li>
+                    <li><strong>Consumer stories</strong> — sample narratives from people who filed complaints</li>
+                </ul>
+
+                <h2>Know your rights</h2>
+                <p>Under the Fair Debt Collection Practices Act (FDCPA):</p>
+                <ul>
+                    <li>Collectors <strong>must identify themselves</strong> and tell you the amount owed</li>
+                    <li>You can <strong>request written verification</strong> of any debt within 30 days</li>
+                    <li>Collectors <strong>cannot</strong> call before 8am or after 9pm</li>
+                    <li>Collectors <strong>cannot</strong> threaten violence, use obscene language, or lie</li>
+                    <li>You can <strong>tell them to stop contacting you</strong> in writing</li>
+                    <li>You can <strong>file a complaint</strong> with the <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB</a></li>
+                </ul>
+
+                <p class="data-note">Source: <a href="https://www.consumerfinance.gov/data-research/consumer-complaints/" target="_blank" rel="noopener">CFPB Consumer Complaint Database</a>.
+                   Data through June 2026. This tool is not affiliated with the CFPB.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Data: <a href="https://www.consumerfinance.gov/data-research/consumer-complaints/" target="_blank" rel="noopener">CFPB Consumer Complaint Database</a>. Not affiliated with the CFPB.</p>
+    </footer>
+
+    <script src="app.js"></script>
+<p class="quest-board-feedback" style="margin:1.25rem auto;max-width:720px;padding:0 1rem;text-align:center;font-size:0.85rem;color:#888;">Have feedback or a related data lead? <a href="https://greattombproductions.github.io/quest-board/?project=debt-collection#suggest" target="_blank" rel="noopener">Suggest it on the Quest Board</a>.</p>
+</body>
+</html>
